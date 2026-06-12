@@ -1,0 +1,12 @@
+{
+  "name": "hpark-skills",
+  "skills": [
+    "./skills/engineering/develop-with-goal",
+    "./skills/engineering/tdd",
+    "./skills/engineering/grill-with-docs",
+    "./skills/engineering/diagnose",
+    "./skills/engineering/to-prd",
+    "./skills/engineering/improve-codebase-architecture",
+    "./skills/productivity/grill-me"
+  ]
+}
